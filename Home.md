@@ -18,26 +18,24 @@ UI Simulation
 
 HOME
 
+![](img/class.PNG)
 
 DIAGRAMAS
 
 Diagrama de clases
-![](img/class.PNG)
+![](https://github.com/guachu/randomSpeakers/blob/master/img/class.PNG)
 
-
-Diagrama de actividad
-![](img/activity.PNG)
 
 Diagrama de componentes
-![](img/component.PNG)
+![](https://github.com/guachu/randomSpeakers/blob/master/img/component.PNG)
 
 Diagrama de despliegue
 
 Versión inicial
-![](img/deployment1.PNG)
+![](https://github.com/guachu/randomSpeakers/blob/master/img/deployment1.PNG)
 
 Versión Escalable AWS
-![](img/deployment2.PNG)
+![](https://github.com/guachu/randomSpeakers/blob/master/img/deployment2.PNG)
 
 *_Vistas:_*
 ------- 
@@ -46,5 +44,3 @@ NINJA MOCK: https://ninjamock.com/s/FM5Z9Sx
 [![Heroku](https://wmpics.pics/di-NNAT.png)](https://randomspeakers.herokuapp.com/)
 
 
-   [juan]: <https://github.com/juanmora98>
-   [alejandra]: <https://github.com/alejaags>
