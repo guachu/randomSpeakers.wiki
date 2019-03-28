@@ -18,7 +18,7 @@ UI Simulation
 
 HOME
 
-![](img/class.PNG)
+![](https://github.com/guachu/randomSpeakers/blob/master/img/home.PNG)
 
 DIAGRAMAS
 
