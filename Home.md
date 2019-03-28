@@ -15,8 +15,9 @@ Random Speakers es una plataforma que permite la interacción entre varios usuar
 
 
 UI Simulation
+
 HOME
-![](img/home.PNG)
+
 
 DIAGRAMAS
 
