@@ -20,6 +20,9 @@
 	
 	
 ## 2. Escenarios de Modificabilidad:
+
+### Escenario 1
+
 1. Fuente: agregar o actualizar una sala
 2. Estímulo: cambio de versión de las salas
 3. Entorno: Explotación
@@ -27,7 +30,9 @@
 5. Respuesta: Se actualiza o crea una nueva sala
 6. Medida de la Respuesta: número de salas registradas en el sistema
 7. Atributo de calidad afectado: modificabilidad
-	
+
+### Escenario 2
+
 1. Fuente: agregar o actualizar un espacio en el área de dibujo
 2. Estímulo: nuevo usuario editando el espacio
 3. Entorno: Explotación
@@ -35,7 +40,9 @@
 5. Respuesta: Se actualiza o inicia el dibujo de la sala
 6. Medida de la Respuesta: Interacción entre usuarios
 7. Atributo de calidad afectado: modificabilidad
-	
+
+### Escenario 3
+
 1. Fuente: actualizar el espacio de chat de la sala
 2. Estímulo: nuevo usuario entra a una sala o existe más de uno en la sala
 3. Entorno: Explotación
