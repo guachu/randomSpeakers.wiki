@@ -16,7 +16,7 @@
 4. Artefacto: Código
 5. Respuesta: Cambios realizados sin excesiva dificultad y sin efectos secundarios
 6. Medida de la Respuesta: Los cambios deben hacerse en el menor tiempo posible
-7. Atributo de calidad afectado: AT01
+7. Atributo de calidad afectado: flexibilidad
 	
 	
 ## 2. Escenarios de Modificabilidad:
